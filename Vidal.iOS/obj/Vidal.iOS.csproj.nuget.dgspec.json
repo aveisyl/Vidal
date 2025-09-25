@@ -1,0 +1,154 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal.iOS\\Vidal.iOS.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal.iOS\\Vidal.iOS.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal.iOS\\Vidal.iOS.csproj",
+        "projectName": "Vidal.iOS",
+        "projectPath": "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal.iOS\\Vidal.iOS.csproj",
+        "packagesPath": "C:\\Users\\ACER ASPIRE\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal.iOS\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ACER ASPIRE\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "xamarinios10"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "xamarinios10": {
+            "projectReferences": {
+              "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal\\Vidal.csproj": {
+                "projectPath": "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal\\Vidal.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "xamarinios10": {
+          "dependencies": {
+            "CarouselView.FormsPlugin": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Xamarin.Essentials": {
+              "target": "Package",
+              "version": "[1.6.1, )"
+            },
+            "Xamarin.Forms": {
+              "target": "Package",
+              "version": "[5.0.0.2012, )"
+            },
+            "sqlite-net-pcl": {
+              "target": "Package",
+              "version": "[1.7.335, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    },
+    "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal\\Vidal.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal\\Vidal.csproj",
+        "projectName": "Vidal",
+        "projectPath": "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal\\Vidal.csproj",
+        "packagesPath": "C:\\Users\\ACER ASPIRE\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ACER ASPIRE\\Documents\\Abegail\\Mobile Apps\\Vidal\\Vidal\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ACER ASPIRE\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.0": {
+            "targetAlias": "netstandard2.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netstandard2.0": {
+          "targetAlias": "netstandard2.0",
+          "dependencies": {
+            "CarouselView.FormsPlugin": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "NETStandard.Library": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.0.3, )",
+              "autoReferenced": true
+            },
+            "Xamarin.Essentials": {
+              "target": "Package",
+              "version": "[1.6.1, )"
+            },
+            "Xamarin.Forms": {
+              "target": "Package",
+              "version": "[5.0.0.2012, )"
+            },
+            "sqlite-net-pcl": {
+              "target": "Package",
+              "version": "[1.7.335, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.212\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

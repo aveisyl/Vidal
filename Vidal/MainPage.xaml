@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" xmlns:vm="clr-namespace:Vidal.ViewModel" xmlns:vm1="clr-namespace:Vidal.ViewModel"
+             x:Class="Vidal.MainPage" NavigationPage.HasNavigationBar="False">
+
+    <ContentPage.BindingContext>    
+        <vm1:MainViewModel x:Name="vm"/>
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="*, 2*, Auto">
+        <BoxView Grid.RowSpan="3">
+            <BoxView.Background>
+                <LinearGradientBrush>
+                    <GradientStopCollection>
+                        <GradientStop Color="#e3bb9d" Offset="0"/>
+                        <GradientStop Color="#e8d9ce" Offset="1"/>
+                    </GradientStopCollection>
+                </LinearGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+        <Grid>
+            <Path Data="M533.007,0H906.975s1.846,121.773.846,189.773c-57,73-159.917,37.446-219.846,40.227-107.042,0-154.968,54.615-154.968,54.615Z"
+                Aspect="Fill" Fill="#dba37d"/>
+            <Image Source="menu.png" WidthRequest="20" HeightRequest="20" HorizontalOptions="Start" VerticalOptions="Start" Margin="25"/>
+            <Image Source="search.png" WidthRequest="20" HeightRequest="20" HorizontalOptions="End" VerticalOptions="Start" Margin="25"/>
+        </Grid>
+        <StackLayout Grid.Row="1" HorizontalOptions="Center" Margin="0,-140,0,0" Spacing="30">
+            <Grid HeightRequest="210" WidthRequest="210" HorizontalOptions="Center">
+                <Ellipse Stroke="White" StrokeThickness="2" Aspect="Fill"/>
+                <Image x:Name="BannerImg" Source="Logo.png" HeightRequest="195" WidthRequest="195" HorizontalOptions="Center"
+                       VerticalOptions="Center"/>
+            </Grid>
+            <StackLayout HorizontalOptions="Center" Spacing="15">
+                <Label Text="Need something to wear?" TextColor="White" FontSize="18" HorizontalOptions="Center"/>
+                <Label Text="Don't Wait!" TextColor="White" FontSize="45" FontAttributes="Bold" HorizontalOptions="Center"/>
+                <Button Text="Shop Now" TextColor="White" BackgroundColor="#dba37d" WidthRequest="150" HeightRequest="46"
+                        CornerRadius="23" HorizontalOptions="Center" Command="{Binding OrderCommand}"/>
+
+            </StackLayout>
+        </StackLayout>
+        <StackLayout Grid.Row="2" Margin="25,0,0,25" Spacing="10">
+            <Label Text="MAWD 12" TextColor="White" Opacity="0.5" FontSize="14"/>
+        </StackLayout>
+    </Grid>
+
+</ContentPage>

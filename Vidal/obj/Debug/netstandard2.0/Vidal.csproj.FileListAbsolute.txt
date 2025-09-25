@@ -1,0 +1,36 @@
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Views\RegistrationPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.AssemblyInfoInputs.cache
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.AssemblyInfo.cs
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.csproj.CoreCompileInputs.cache
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.dll
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\ref\Vidal.dll
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.pdb
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\bin\Debug\netstandard2.0\Vidal.deps.json
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\bin\Debug\netstandard2.0\Vidal.dll
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\bin\Debug\netstandard2.0\ref\Vidal.dll
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\bin\Debug\netstandard2.0\Vidal.pdb
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Views\Homepage.xaml.g.cs
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Views\LoginPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.csprojAssemblyReference.cache
+C:\Users\ACER ASPIRE\Desktop\Vidal\Vidal\obj\Debug\netstandard2.0\OrderPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\bin\Debug\netstandard2.0\Vidal.deps.json
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\bin\Debug\netstandard2.0\Vidal.dll
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\bin\Debug\netstandard2.0\ref\Vidal.dll
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\bin\Debug\netstandard2.0\Vidal.pdb
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.csprojAssemblyReference.cache
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\OrderPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Views\Homepage.xaml.g.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Views\LoginPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Views\RegistrationPage.xaml.g.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.AssemblyInfoInputs.cache
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.AssemblyInfo.cs
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.csproj.CoreCompileInputs.cache
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.dll
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\ref\Vidal.dll
+C:\Users\ACER ASPIRE\Documents\Abegail\Mobile Apps\Vidal\Vidal\obj\Debug\netstandard2.0\Vidal.pdb

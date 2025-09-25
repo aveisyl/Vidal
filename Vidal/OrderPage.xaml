@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" xmlns:vm="clr-namespace:Vidal.ViewModel"
+             x:Class="Vidal.OrderPage" NavigationPage.HasNavigationBar="False">
+    <ContentPage.BindingContext>
+        <vm:OrderViewModel x:Name="vm"/>
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="130, *">
+        <BoxView Grid.RowSpan="2">
+            <BoxView.Background>
+                <LinearGradientBrush>
+                    <GradientStopCollection>
+                        <GradientStop Color="#e3bb9d" Offset="0"/>
+                        <GradientStop Color="#e8d9ce" Offset="1"/>
+                    </GradientStopCollection>
+                </LinearGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+        <Grid>
+            <Path Data="M533.007,0H906.975s1.846,121.773.846,189.773c-57,73-159.917,37.446-219.846,40.227-107.042,0-154.968,54.615-154.968,54.615Z"
+                  Aspect="Fill" Fill="#dba37d"/>
+            <StackLayout Orientation="Horizontal" Margin="25" Spacing="20" VerticalOptions="Start">
+                <ImageButton Source="back.png" BackgroundColor="Transparent" WidthRequest="20" HeightRequest="20"
+                             HorizontalOptions="Start" VerticalOptions="Center" Command="{Binding BackCommand}"/>
+                <Label Text="MENU" TextColor="Black" FontSize="20" FontAttributes="Bold" VerticalOptions="Start"/>
+            </StackLayout>
+        </Grid>
+        <CarouselView Grid.Row="1" ItemsSource="{Binding MenuList}" PeekAreaInsets="80" Margin="0,-20,0,20">
+            <CarouselView.ItemsLayout>
+                <LinearItemsLayout Orientation="Horizontal" ItemSpacing="10"/>
+            </CarouselView.ItemsLayout>
+            <CarouselView.ItemTemplate>
+                <DataTemplate>
+                    <Grid HeightRequest="520" WidthRequest="212" HorizontalOptions="Center">
+                        <Grid RowDefinitions="*,*,*" WidthRequest="175" HorizontalOptions="Center" Margin="0,50">
+                            <BoxView Grid.RowSpan="3" BackgroundColor="#e8e6d9" CornerRadius="35"/>
+                            <StackLayout Grid.Row="1" Padding="30" VerticalOptions="Center">
+                                <Label Text="{Binding Title}" TextColor="Black" FontSize="18" FontAttributes="Bold" HorizontalTextAlignment="Center"/>
+                                <Label Text="{Binding Description}" TextColor="Black" FontSize="14" HorizontalTextAlignment="Center"/>
+                            </StackLayout>
+                            <StackLayout Grid.Row="2" Spacing="20" Padding="20" VerticalOptions="End">
+                                <Label Text="{Binding Price}" TextColor="White" FontSize="20" FontAttributes="Bold" HorizontalTextAlignment="Center"/>
+                                <Button Text="ADD" TextColor="White" BackgroundColor="#dba37d" WidthRequest="100" HeightRequest="50" CornerRadius="20" HorizontalOptions="Center"/>
+                            </StackLayout>
+                        </Grid>
+                        <Grid HeightRequest="210" WidthRequest="210" VerticalOptions="Start" HorizontalOptions="Center">
+                            <Rectangle Stroke="white" StrokeThickness="2" Aspect="Fill"/>
+                            <Image x:Name="MenuImg" Source="{Binding Image}" HeightRequest="195" WidthRequest="195" HorizontalOptions="Center" VerticalOptions="Center"/>
+                        </Grid>
+                    </Grid>
+                </DataTemplate>
+            </CarouselView.ItemTemplate>
+        </CarouselView>
+    </Grid>
+</ContentPage>
